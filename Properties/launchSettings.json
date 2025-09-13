@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Parcial Poe": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
